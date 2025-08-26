@@ -1,5 +1,10 @@
 package Model;
 
-public class Tecnico {
+public class Tecnico extends Usuario {
+
+    
+
+
+
     
 }

@@ -1,10 +1,8 @@
 package Model;
 
 public class Usuario {
-    id String;
-    nome String;
-    email String;
-    tipousuario ;
-
-
+   String  Nom_user;
+   String  ID_user;
+   int Idade_user;
+   String Email_user;
 }
